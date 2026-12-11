@@ -1,11 +1,11 @@
 # Lighthouse
 
-Prompt library for Microsoft 365 Copilot, organized by business process.
+Prompt library for Microsoft 365 Copilot, organized as a catalog.
 
 ## Structure
 
 ```
-Business Processes/
+Catalog/
   Source to Pay/
     Manage Supplier Relationships/
       Maverick spending/
