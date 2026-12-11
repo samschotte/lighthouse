@@ -4,8 +4,6 @@
 
 ## Prompt
 
-Review the attached spend data and identify purchases made outside approved contracts or preferred suppliers (maverick spend). For each instance, list the supplier, category, amount, requester or cost center, and the approved alternative if one exists. Summarize total maverick spend by category and suggest the top three actions to bring it back under contract.
+ask for which legal entity
 
-## Inputs
-- Spend or PO export (Excel/CSV)
-- Approved supplier / contract list
+analyze maverick spending in selected entity and suggest mitigation
